@@ -1,21 +1,16 @@
 ---
-title: "Tigers Sign Kevin Gausman"
-description: "Dec. 1: The Tigers have formally announced Gausman’s signing. The team confirmed the $25MM salary in today’s press release and also detailed that there’s a one-time, $2MM assignment bonus if Gausman is traded to another club. Nov. 25: The Tigers and right-hander Kevin Gausman have agreed to a…"
+title: "Tigers sign Kevin Gausman"
+description: "Detroit Tigers signed free agent RHP Kevin Gausman."
 cover: "@assets/images/articles/2026-12-01-tigers-sign-kevin-gausman/cover.jpg"
-covert_alt: "DodgerBytes card: Tigers Sign Kevin Gausman"
+covert_alt: "DodgerBytes card: Tigers sign Kevin Gausman"
 category: "around-mlb"
 authors: ["dodgerbytes-wire"]
-publishedTime: "2026-12-01T16:10:56.000Z"
-isMainHeadline: false
-isSubHeadline: false
-label: "REPORT"
-sourceUrl: "https://www.mlbtraderumors.com/2026/12/tigers-to-sign-kevin-gausman.html"
+publishedTime: "2026-12-01T16:24:17.000Z"
+isMainHeadline: true
+isSubHeadline: true
+label: "OFFICIAL"
 ---
 
-Per **Jeff Passan**, via MLB Trade Rumors.
+Detroit Tigers signed free agent RHP Kevin Gausman.
 
-Dec. 1: The Tigers have formally announced Gausman’s signing. The team confirmed the $25MM salary in today’s press release and also detailed that there’s a one-time, $2MM assignment bonus if Gausman is traded to another club. Nov. 25: The Tigers and right-hander Kevin Gausman have agreed to a one-year, $25MM contract, reports Jeff Passan of […]
-
-_Reported, not yet official until announced by the team._
-
-[Read the original story](https://www.mlbtraderumors.com/2026/12/tigers-to-sign-kevin-gausman.html)
+_Source: MLB's official transactions and data._
