@@ -1,0 +1,141 @@
+---
+isDraft: false
+isMainHeadline: false
+isSubHeadline: false
+title: How to get a Dodger Stadium wallpaper and moving screen saver on your Mac
+description: >-
+  Every step from the TikTok: set Dodger Stadium as your Mac wallpaper, then
+  make a stadium video play as your screen saver when you lock it.
+cover: '@assets/images/articles/dodger-stadium-wallpaper-mac/cover.jpg'
+covert_alt: Dodger Stadium as the wallpaper on a laptop
+category: how-to
+publishedTime: 2026-12-31T04:00:00.000Z
+authors:
+  - dodgerbytes
+---
+
+There are two parts. The **wallpaper** takes about two minutes and works on any Mac. The **moving screen saver** takes longer, needs a newer Mac and uses Terminal.
+
+## Part 1: The wallpaper
+
+1. Find a Dodger Stadium video you love. The higher the quality, the better. 4K is best.
+2. Play it full screen and pause on your favorite shot.
+3. Press **Shift + Command + 3** to take a screenshot. It lands on your desktop.
+4. Open **System Settings**, then **Wallpaper**.
+5. Under **Your Photos**, click **Add Photo**, then **Choose File**, and pick your screenshot.
+
+That's it. You've got a Dodger Stadium wallpaper.
+
+![The Wallpaper page in System Settings with a Dodger Stadium photo selected](@assets/images/articles/dodger-stadium-wallpaper-mac/add-photo.jpg)
+
+## Part 2: The moving screen saver
+
+Apple doesn't have a button for using your own video. The trick is to swap your video in for one of Apple's. We'll use Dubai Skyline.
+
+**Before you start, know this:**
+
+- This is unofficial. Apple doesn't support it, and a macOS update can undo it.
+- It keeps a backup of Apple's video, and one command puts it back.
+- If it's a work or school Mac, ask before you do this.
+
+**What you need:**
+
+- A Mac with an Apple chip (M1 or newer)
+- macOS 26 or newer. I did this on macOS 27.
+- About 8 GB of free space
+- A **landscape** video saved as an .mp4 or .mov. Anywhere from 30 seconds to 5 minutes works well.
+
+### Step 1: Download Dubai Skyline
+
+Go to **System Settings**, **Wallpaper**, then **Screen Saver**. Choose **Custom**, scroll to **Cityscape** and click **Dubai Skyline**. Wait for it to finish downloading, then click **Done**.
+
+![The Cityscape screen savers with Dubai Skyline selected](@assets/images/articles/dodger-stadium-wallpaper-mac/pick-dubai.jpg)
+
+### Step 2: Get the kit
+
+[Download the DodgerBytes screen saver kit](/downloads/dodgerbytes-mac-screensaver.zip), then double-click it in your Downloads folder to unzip it.
+
+It's a small set of scripts. You can open every file and read exactly what it does.
+
+### Step 3: Get Apple's free tools
+
+Open the **Terminal** app, paste this and press Return:
+
+```
+xcode-select --install
+```
+
+Click **Install** if a window pops up. If it says the tools are already installed, you're good.
+
+### Step 4: Test your video
+
+This makes a 10 second test and changes nothing on your Mac. Paste the line below, but **don't press Return yet**:
+
+```
+bash ~/Downloads/dodgerbytes-mac-screensaver/start.sh check
+```
+
+Add a space, drag your video from Finder into the Terminal window, then press Return. If your Mac asks whether Terminal can use a folder, click **Allow**.
+
+You want to see **PASSED**.
+
+### Step 5: Swap it in
+
+Same thing, but with **install**. Paste this, add a space, drag in your video and press Return:
+
+```
+bash ~/Downloads/dodgerbytes-mac-screensaver/start.sh install
+```
+
+This is the slow part. It can take 15 minutes or more, because the video has to be rebuilt in Apple's format. Skip that and your screen can go black. Stay plugged in and keep the window open.
+
+### Step 6: Watch it
+
+```
+open -a ScreenSaverEngine
+```
+
+Your Mac will still call it Dubai Skyline. That's normal, and kind of the best part.
+
+![System Settings showing the Dodgers logo labeled Dubai Skyline](@assets/images/articles/dodger-stadium-wallpaper-mac/dubai-skyline.jpg)
+
+## Make it play when you lock your Mac
+
+Locking a Mac normally shows your wallpaper, and the screen saver waits for its timer. This makes **Control + Command + Q** start the screen saver, which locks your Mac.
+
+1. Go to **System Settings**, **Lock Screen**.
+2. Set **Require password after screen saver begins or display is turned off** to **Immediately**. Don't skip this. It's what locks your Mac.
+3. Paste this into Terminal:
+
+```
+bash ~/Downloads/dodgerbytes-mac-screensaver/start.sh lock on
+```
+
+Press **Control + Command + Q**, let go and don't touch anything. When you come back, **make sure it asks for Touch ID or your password**. If it doesn't, turn this off with the command below.
+
+Locking from the Apple menu or the Touch ID button still shows your normal wallpaper.
+
+## How to undo it
+
+Put Apple's Dubai Skyline back:
+
+```
+bash ~/Downloads/dodgerbytes-mac-screensaver/start.sh undo
+```
+
+Go back to the normal lock shortcut:
+
+```
+bash ~/Downloads/dodgerbytes-mac-screensaver/start.sh lock off
+```
+
+The backup lives in your **Movies** folder, in **DodgerBytes Screen Saver**. Don't delete it until you've put Apple's video back.
+
+## If something goes wrong
+
+- **It says STOPPED:** read that line. It tells you what to fix and whether anything changed.
+- **You still see Dubai:** log out and back in. If a macOS update brought Dubai back, run the install step again.
+- **The screen is black:** run the undo command, then try a different video.
+- **It looks blurry:** start with a 4K video.
+
+Stuck? Ask in the comments on [TikTok](https://www.tiktok.com/@dodger.bytes).
