@@ -29,6 +29,7 @@ export const NAVIGATION_LINKS: Link[] = [
   { href: "/categories/on-this-day", text: "On This Day" },
   { href: "/categories/around-mlb", text: "Around MLB" },
   { href: "/categories/weekly-recap", text: "Weekly Recap" },
+  { href: "/categories/how-to", text: "How To" },
 ];
 
 export const OTHER_LINKS: Link[] = [
